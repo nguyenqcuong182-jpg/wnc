@@ -1,12 +1,12 @@
 import './App.css'
-import UserList from './assets/component/Userlist'
-
+import UserList from './component/Userlist'
+import Content from './component/Api'
 function App() {
   return (
-    <main className="app-shell">
+    <main className="Danh sách nguời dùng">
       <UserList />
+      <Content />
     </main>
   )
 }
-
 export default App
